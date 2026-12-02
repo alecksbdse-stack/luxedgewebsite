@@ -127,6 +127,20 @@ section{padding:76px 0}
 .three2{grid-template-columns:1fr}
 }
 @media (max-width:560px){.grid{columns:1}.steps{grid-template-columns:1fr}.two{grid-template-columns:1fr}.facts{gap:26px}}
+
+/* extra phone and tablet polish */
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+.built .three2 figcaption{color:var(--panel-ink);opacity:.82}
+.qbar{display:none;position:fixed;left:0;right:0;bottom:0;z-index:10;gap:10px;padding:10px 16px calc(10px + env(safe-area-inset-bottom,0px));background:var(--bg);border-top:1px solid var(--line)}
+.qbar a{flex:1;min-height:48px;display:flex;align-items:center;justify-content:center;text-decoration:none;font:600 16px var(--sans);border:1px solid var(--line);color:var(--ink);background:var(--card)}
+.qbar a.wa{background:var(--brass);border-color:var(--brass);color:#16201e}
+#lb img{max-height:78vh;max-height:78dvh}
+@media (max-width:900px){
+.nav.open ul{max-height:calc(100vh - 72px);max-height:calc(100dvh - 72px);overflow:auto}
+.nav.open ul a{display:block;padding:10px 0;font-size:17px}
+.qbar{display:flex}
+body{padding-bottom:calc(72px + env(safe-area-inset-bottom,0px))}
+}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 
 /* phones and tablets */
@@ -257,7 +271,7 @@ footer .wrap{flex-direction:column}
 
 <section class="contact" id="contact"><div class="wrap cgrid">
 <div><h2>Tell us about your space</h2><p style="color:var(--mut);margin-top:18px">Share a few details and we will come back within two working days to arrange a free first consultation.</p>
-<dl><dt>WhatsApp</dt><dd><a href="https://wa.me/27608081464" target="_top" rel="noopener">060 808 1464</a></dd><dt>Studio hours</dt><dd>Monday to Friday, 8:00 to 17:00</dd></dl></div>
+<dl><dt>Phone and WhatsApp</dt><dd><a href="tel:+27842786278">084 278 6278</a> (call or <a href="https://wa.me/27842786278" target="_top" rel="noopener">WhatsApp</a>)</dd><dt>WhatsApp only</dt><dd><a href="https://wa.me/27608081464" target="_top" rel="noopener">060 808 1464</a></dd><dt>Email</dt><dd><a href="mailto:info.luxedgeint@gmail.com">info.luxedgeint@gmail.com</a></dd><dt>Studio hours</dt><dd>Monday to Friday, 8:00 to 17:00</dd></dl></div>
 <form id="f">
 <label>Your name<input name="n" required autocomplete="name"></label>
 <label>Project type<select name="t"><option>Home interior</option><option>Office or commercial</option><option>Wardrobe or storage</option><option>Pantry units</option></select></label>
@@ -266,8 +280,9 @@ footer .wrap{flex-direction:column}
 </form></div></section>
 </main>
 
-<footer><div class="wrap"><span>&copy; 2026 LuxEdge Interiors</span><span>Design, joinery and installation</span></div></footer>
+<footer><div class="wrap"><span>&copy; 2026 LuxEdge Interiors</span><span>Design, joinery and installation</span><span><a href="tel:+27842786278">084 278 6278</a> &middot; <a href="mailto:info.luxedgeint@gmail.com">info.luxedgeint@gmail.com</a></span></div></footer>
 
+<nav class="qbar" aria-label="Quick contact"><a href="tel:+27842786278">Call us</a><a class="wa" href="https://wa.me/27842786278" target="_top" rel="noopener">WhatsApp</a></nav>
 <div id="lb" role="dialog" aria-modal="true" aria-label="Image viewer"><button aria-label="Close">&times;</button><img alt=""><p></p></div>
 
 <script>
